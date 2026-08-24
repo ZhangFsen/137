@@ -1,0 +1,12 @@
+{
+  "versionCode": 37,
+  "versionName": "6.18.8",
+  "apkUrl": "https://gitee.com/zhangfsen/mjy-update/releases/download/v6.18.8/MiaoJiZhang-v6.18.8.apk",
+  "notes": [
+    "适配 Android 15 状态栏和底部导航栏",
+    "固定 WebView 文字缩放，减少不同手机上的 UI 比例差异",
+    "桌面图标升级为 Adaptive Icon，修复部分手机图标白边",
+    "缩小桌面图标前景 LOGO，并同步旧系统回退图标",
+    "优化 Android 12+ 启动页过渡并恢复 WebView 默认字体缩放"
+  ]
+}

@@ -1,0 +1,19 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFF8EF</item>
+        <item name="android:navigationBarColor">#FFF8EF</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+
+    <style name="AppStartingTheme" parent="@style/AppTheme">
+        <item name="android:windowBackground">#FF7A00</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#FF7A00</item>
+        <item name="android:navigationBarColor">#FF7A00</item>
+        <item name="android:windowSplashScreenBackground">#FF7A00</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+    </style>
+</resources>
